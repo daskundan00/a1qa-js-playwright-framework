@@ -5,10 +5,10 @@
     "password": ""
   },
   "basicAuthCredentials": {
-    "username": "",
-    "password": ""
+    "username": "admin",
+    "password": "admin"
   },
   "successfulBasicAuthMessage": "Congratulations! You must have the proper credentials.",
-  "fileForUpload": "",
-  "downloadFileName": ""
+  "fileForUpload": "tests/resources/test.txt",
+  "downloadFileName": "sampleFile.txt"
 }

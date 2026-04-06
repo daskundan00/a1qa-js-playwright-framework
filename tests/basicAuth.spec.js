@@ -1,7 +1,7 @@
 import { testWithAuth, expect } from "#framework/ui/fixtures/browser.fixture.js";
 import { testData } from "#framework/utils/ConfigReader.js";
-import BasicAuthPage from "./pages/BasicAuthPage";
-import MainPage from "./pages/MainPage";
+import BasicAuthPage from "./pages/basicAuthpage.js";
+import MainPage from "./pages/MainPage.js";
 
 testWithAuth('should perform Basic Auth action', async ({ customBrowser: browser }) => {
   const mainPage = new MainPage(browser.page);

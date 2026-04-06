@@ -1,8 +1,8 @@
 import BasePage from "#framework/ui/page/BasePage.js";
-import { Label } from "#framework/ui/elements/index.js";
+import { Label } from '#framework/ui/elements/index.js';
 import { preciseTextLocator } from "#framework/utils/locatorHelper.js";
 
-export default class BasicAuthPage extends BasePage {
+export default class basicAuthpage extends BasePage {
   constructor(page) {
     super(
       new Label(
@@ -11,7 +11,6 @@ export default class BasicAuthPage extends BasePage {
       ),
       "Basic Auth Page"
     );
-
     this.successMessage = new Label(
       page.locator('//*[@id="content"]/div/p'),
       'Success message'
